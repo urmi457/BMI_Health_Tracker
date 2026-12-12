@@ -1,0 +1,6 @@
+bin/
+data/
+jre/
+*.class
+*.jar
+.settings/
